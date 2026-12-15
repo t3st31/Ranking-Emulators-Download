@@ -14,8 +14,8 @@
 |-----:|--------|----------|---------------|
 | 🥇 | **Winlator BrunoDev** | ![](https://img.shields.io/github/downloads/brunodev85/winlator/total?style=for-the-badge&logo=github) | ![](https://img.shields.io/github/v/release/brunodev85/winlator?style=flat-square) |
 | 🥈 | **K11MCH1 Turnip Drivers** | ![](https://img.shields.io/github/downloads/K11MCH1/AdrenoToolsDrivers/total?style=for-the-badge&logo=github) | ![](https://img.shields.io/github/v/release/K11MCH1/AdrenoToolsDrivers?style=flat-square) |
-| 🥉 | **Citra (weihuoya)** | ![](https://img.shields.io/github/downloads/weihuoya/citra/total?style=for-the-badge&logo=github) | ![](https://img.shields.io/github/v/release/weihuoya/citra?style=flat-square) |
-| 4 | **Azahar** | ![](https://img.shields.io/github/downloads/azahar-emu/azahar/total?style=for-the-badge&logo=github) | ![](https://img.shields.io/github/v/release/azahar-emu/azahar?style=flat-square) |
+| 🥉 | **Azahar** | ![](https://img.shields.io/github/downloads/azahar-emu/azahar/total?style=for-the-badge&logo=github) | ![](https://img.shields.io/github/v/release/azahar-emu/azahar?style=flat-square) |
+| 4 | **Citra (weihuoya)** | ![](https://img.shields.io/github/downloads/weihuoya/citra/total?style=for-the-badge&logo=github) | ![](https://img.shields.io/github/v/release/weihuoya/citra?style=flat-square) |
 | 5 | **Vita3K Android** | ![](https://img.shields.io/github/downloads/Vita3K/Vita3K-Android/total?style=for-the-badge&logo=github) | ![](https://img.shields.io/github/v/release/Vita3K/Vita3K-Android?style=flat-square) |
 | 6 | **NetherSX2 Patch** | ![](https://img.shields.io/github/downloads/Trixarian/NetherSX2-patch/total?style=for-the-badge&logo=github) | ![](https://img.shields.io/github/v/release/Trixarian/NetherSX2-patch?style=flat-square) |
 | 7 | **Cemu** | ![](https://img.shields.io/github/downloads/SSimco/Cemu/total?style=for-the-badge&logo=github) | ![](https://img.shields.io/github/v/release/SSimco/Cemu?style=flat-square) |
