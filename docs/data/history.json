@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:58:32.572Z",
+  "updatedAt": "2026-12-24T21:50:10.993Z",
   "entries": [
     {
       "date": "2026-08-10",
@@ -955,10 +955,10 @@
     },
     {
       "date": "2026-12-24",
-      "totalDownloads": 94073099,
+      "totalDownloads": 94108706,
       "totalProjects": 71,
-      "totalReleases": 2783,
-      "totalAssets": 11953
+      "totalReleases": 2784,
+      "totalAssets": 11975
     }
   ],
   "projectSnapshots": [
@@ -59529,223 +59529,223 @@
       "projects": [
         {
           "repo": "brunodev85/winlator",
-          "downloads": 17845434,
+          "downloads": 17849819,
           "releases": 18,
           "latestReleaseDate": "2026-12-10T20:05:40Z"
         },
         {
           "repo": "K11MCH1/AdrenoToolsDrivers",
-          "downloads": 13474948,
+          "downloads": 13478276,
           "releases": 153,
           "latestReleaseDate": "2026-01-14T13:54:43Z"
         },
         {
           "repo": "azahar-emu/azahar",
-          "downloads": 10218179,
+          "downloads": 10223484,
           "releases": 85,
           "latestReleaseDate": "2026-12-15T12:22:42Z"
         },
         {
           "repo": "weihuoya/citra",
-          "downloads": 10008336,
+          "downloads": 10008820,
           "releases": 114,
           "latestReleaseDate": "2025-11-12T02:51:02Z"
         },
         {
           "repo": "Vita3K/Vita3K-Android",
-          "downloads": 4369667,
+          "downloads": 4369786,
           "releases": 12,
           "latestReleaseDate": "2024-06-06T20:36:09Z"
         },
         {
           "repo": "Trixarian/NetherSX2-patch",
-          "downloads": 3864408,
+          "downloads": 3865438,
           "releases": 14,
           "latestReleaseDate": "2025-12-25T12:22:12Z"
         },
         {
           "repo": "SSimco/Cemu",
-          "downloads": 3036704,
+          "downloads": 3037321,
           "releases": 9,
           "latestReleaseDate": "2026-04-25T21:55:25Z"
         },
         {
           "repo": "StevenMXZ/freedreno_turnip-CI",
-          "downloads": 2258279,
+          "downloads": 2261403,
           "releases": 87,
           "latestReleaseDate": "2026-12-13T20:12:02Z"
         },
         {
           "repo": "StevenMXZ/Winlator-Ludashi",
-          "downloads": 1924855,
+          "downloads": 1925843,
           "releases": 21,
           "latestReleaseDate": "2026-11-14T19:41:52Z"
         },
         {
           "repo": "ARMSX2/ARMSX2",
-          "downloads": 1901915,
-          "releases": 233,
-          "latestReleaseDate": "2026-12-24T16:28:49Z"
+          "downloads": 1906370,
+          "releases": 234,
+          "latestReleaseDate": "2026-12-24T18:19:05Z"
         },
         {
           "repo": "The412Banner/Banners-Turnip",
-          "downloads": 1888763,
+          "downloads": 1890120,
           "releases": 1000,
-          "latestReleaseDate": "2026-12-24T16:35:56Z"
+          "latestReleaseDate": "2026-12-24T21:40:29Z"
         },
         {
           "repo": "Producdevity/gamehub-lite",
-          "downloads": 1810171,
+          "downloads": 1810924,
           "releases": 14,
           "latestReleaseDate": "2026-07-02T19:43:40Z"
         },
         {
           "repo": "Trixarian/NetherSX2-classic",
-          "downloads": 1657950,
+          "downloads": 1658398,
           "releases": 9,
           "latestReleaseDate": "2025-12-25T12:22:14Z"
         },
         {
           "repo": "utkarshdalal/GameNative",
-          "downloads": 1655699,
+          "downloads": 1656775,
           "releases": 79,
           "latestReleaseDate": "2026-12-07T12:46:59Z"
         },
         {
           "repo": "The412Banner/Bannerlator",
-          "downloads": 1488006,
+          "downloads": 1488445,
           "releases": 97,
           "latestReleaseDate": "2026-12-22T21:49:18Z"
         },
         {
           "repo": "longjunyu2/winlator",
-          "downloads": 1037037,
+          "downloads": 1037054,
           "releases": 6,
           "latestReleaseDate": "2025-01-25T09:40:50Z"
         },
         {
           "repo": "flyinghead/flycast",
-          "downloads": 1008395,
+          "downloads": 1008949,
           "releases": 12,
           "latestReleaseDate": "2026-08-19T11:47:09Z"
         },
         {
           "repo": "whitebelyash/AdrenoToolsDrivers",
-          "downloads": 999637,
+          "downloads": 1000042,
           "releases": 44,
           "latestReleaseDate": "2026-09-19T13:30:05Z"
         },
         {
           "repo": "whitebelyash/freedreno_turnip-CI",
-          "downloads": 999637,
+          "downloads": 1000042,
           "releases": 44,
           "latestReleaseDate": "2026-09-19T13:30:05Z"
         },
         {
           "repo": "ARMSX2/ARMSX3",
-          "downloads": 978308,
+          "downloads": 979720,
           "releases": 91,
           "latestReleaseDate": "2026-12-23T17:05:22Z"
         },
         {
           "repo": "Weab-chan/freedreno_turnip-CI",
-          "downloads": 902546,
+          "downloads": 902679,
           "releases": 32,
           "latestReleaseDate": "2025-10-11T23:54:12Z"
         },
         {
           "repo": "RPCSX/rpcsx-ui-android",
-          "downloads": 890989,
+          "downloads": 891135,
           "releases": 3,
           "latestReleaseDate": "2025-04-25T16:02:13Z"
         },
         {
           "repo": "coffincolors/winlator",
-          "downloads": 886884,
+          "downloads": 887005,
           "releases": 17,
           "latestReleaseDate": "2025-08-07T07:49:41Z"
         },
         {
           "repo": "aenu1/aps3e",
-          "downloads": 852764,
+          "downloads": 853150,
           "releases": 25,
           "latestReleaseDate": "2026-12-08T19:21:50Z"
         },
         {
           "repo": "afeimod/winlator-mod",
-          "downloads": 841258,
+          "downloads": 841317,
           "releases": 46,
           "latestReleaseDate": "2025-12-02T08:21:17Z"
         },
         {
           "repo": "Fcharan/WinlatorMali",
-          "downloads": 840010,
+          "downloads": 840388,
           "releases": 6,
           "latestReleaseDate": "2026-10-29T08:08:48Z"
         },
         {
           "repo": "Medard22/Dolphin-MMJR2-VBI",
-          "downloads": 820236,
+          "downloads": 820382,
           "releases": 12,
           "latestReleaseDate": "2025-07-20T08:56:45Z"
         },
         {
           "repo": "xodiosx/XoDos",
-          "downloads": 798947,
+          "downloads": 799031,
           "releases": 15,
           "latestReleaseDate": "2025-11-09T15:21:38Z"
         },
         {
           "repo": "Ashnar2602/X360-Mobile---OFFICIAL",
-          "downloads": 775095,
+          "downloads": 775685,
           "releases": 24,
           "latestReleaseDate": "2026-12-11T19:15:37Z"
         },
         {
           "repo": "jacojayy/star",
-          "downloads": 653652,
+          "downloads": 655532,
           "releases": 18,
           "latestReleaseDate": "2026-11-21T19:53:23Z"
         },
         {
           "repo": "HorizonEmuTeam/Horizon-Emu",
-          "downloads": 506622,
+          "downloads": 506658,
           "releases": 2,
           "latestReleaseDate": "2025-02-28T07:48:56Z"
         },
         {
           "repo": "The412Banner/bannerhub",
-          "downloads": 448161,
+          "downloads": 448278,
           "releases": 22,
           "latestReleaseDate": "2026-09-12T01:44:41Z"
         },
         {
           "repo": "rfandango/XenDroid",
-          "downloads": 330076,
+          "downloads": 330325,
           "releases": 13,
           "latestReleaseDate": "2026-08-14T11:11:00Z"
         },
         {
           "repo": "winebox64/winlator",
-          "downloads": 314076,
+          "downloads": 314123,
           "releases": 4,
           "latestReleaseDate": "2025-03-03T03:01:09Z"
         },
         {
           "repo": "WinNative-Emu/WinNative",
-          "downloads": 221217,
+          "downloads": 221423,
           "releases": 13,
           "latestReleaseDate": "2026-10-12T11:19:55Z"
         },
         {
           "repo": "XHYN-PH/exagear-302",
-          "downloads": 197955,
+          "downloads": 198000,
           "releases": 2,
           "latestReleaseDate": "2024-01-12T16:20:17Z"
         },
         {
           "repo": "Stredohori/Winlator-CMOD",
-          "downloads": 162643,
+          "downloads": 162678,
           "releases": 32,
           "latestReleaseDate": "2026-02-02T12:47:23Z"
         },
@@ -59757,7 +59757,7 @@
         },
         {
           "repo": "Swordfish90/Lemuroid",
-          "downloads": 125376,
+          "downloads": 125493,
           "releases": 23,
           "latestReleaseDate": "2026-04-21T08:52:05Z"
         },
@@ -59769,37 +59769,37 @@
         },
         {
           "repo": "ajay9634/winlator-ajay",
-          "downloads": 104763,
+          "downloads": 104771,
           "releases": 6,
           "latestReleaseDate": "2026-06-15T05:01:20Z"
         },
         {
           "repo": "oxters168/Pluvia",
-          "downloads": 101270,
+          "downloads": 101274,
           "releases": 6,
           "latestReleaseDate": "2025-03-02T00:58:48Z"
         },
         {
           "repo": "REF4IK/winlator-ref4ik-",
-          "downloads": 100825,
+          "downloads": 100838,
           "releases": 15,
           "latestReleaseDate": "2026-12-07T11:38:23Z"
         },
         {
           "repo": "REF4IK/winlator-ref4ik-",
-          "downloads": 100825,
+          "downloads": 100838,
           "releases": 15,
           "latestReleaseDate": "2026-12-07T11:38:23Z"
         },
         {
           "repo": "JURIS-X/winlator_x",
-          "downloads": 87683,
+          "downloads": 87685,
           "releases": 5,
           "latestReleaseDate": "2025-04-22T14:19:23Z"
         },
         {
           "repo": "slaker222/Steamlator",
-          "downloads": 76004,
+          "downloads": 76029,
           "releases": 4,
           "latestReleaseDate": "2026-04-29T11:14:37Z"
         },
@@ -59811,7 +59811,7 @@
         },
         {
           "repo": "StevenMXZ/Adrenotools-Drivers",
-          "downloads": 53238,
+          "downloads": 53241,
           "releases": 5,
           "latestReleaseDate": "2026-01-05T10:36:05Z"
         },
@@ -59829,25 +59829,25 @@
         },
         {
           "repo": "jaycore/mobox-patched",
-          "downloads": 22541,
+          "downloads": 22542,
           "releases": 5,
           "latestReleaseDate": "2025-06-26T21:09:19Z"
         },
         {
           "repo": "WinlatorXR/WinlatorXR",
-          "downloads": 15953,
+          "downloads": 15975,
           "releases": 4,
           "latestReleaseDate": "2026-10-09T17:41:05Z"
         },
         {
           "repo": "ItzDFPlayer/gamehub-lite",
-          "downloads": 8563,
+          "downloads": 8564,
           "releases": 2,
           "latestReleaseDate": "2026-01-06T21:01:46Z"
         },
         {
           "repo": "WinDroidEmulation/WinNative",
-          "downloads": 7346,
+          "downloads": 7348,
           "releases": 29,
           "latestReleaseDate": "2026-06-20T00:47:20Z"
         },
@@ -59859,7 +59859,7 @@
         },
         {
           "repo": "edeegg/sharpemu-arm64",
-          "downloads": 3443,
+          "downloads": 3446,
           "releases": 2,
           "latestReleaseDate": "2026-08-05T07:38:15Z"
         },
@@ -59871,7 +59871,7 @@
         },
         {
           "repo": "winlatorbrasil/Exiled-Kingdoms-Multiplayer",
-          "downloads": 3258,
+          "downloads": 3288,
           "releases": 26,
           "latestReleaseDate": "2026-12-22T16:36:17Z"
         },
@@ -59883,7 +59883,7 @@
         },
         {
           "repo": "Alexoqool/winlator-bionic-build",
-          "downloads": 2608,
+          "downloads": 2611,
           "releases": 32,
           "latestReleaseDate": "2026-05-03T01:49:34Z"
         },
@@ -59901,7 +59901,7 @@
         },
         {
           "repo": "deivid22srk/Winlator-Xmod",
-          "downloads": 565,
+          "downloads": 566,
           "releases": 3,
           "latestReleaseDate": "2025-09-20T16:27:49Z"
         },
